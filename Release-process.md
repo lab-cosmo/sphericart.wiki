@@ -9,6 +9,6 @@ Here is how to release a new version of sphericart
     - this will automatically create a release for this tag, and attach the build wheels to the release
     - the release creation will automatically update the version archived on [zenodo](https://zenodo.org/record/7866676)
 6. update the description of the github release for this tag, including the main user-facing changes
-7. download the wheels and sdist from the release on your compute
+7. download the wheels and sdist from the release on your computer
 8. test the wheels locally: they should install, import and run fine.
 9. upload wheels to PyPI with `twine upload <all-release-files-here>` (`pip install twine`). You might need to login to your PyPI account with `twine` first. This is definitive and can not be undone!
